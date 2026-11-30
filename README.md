@@ -61,3 +61,9 @@ Released under the [MIT License](LICENSE).
 **Inspiration:** The library layout and workflow were inspired by [Game Shelf](https://github.com/tetsuya-dev-jp/obsidian-game-shelf) by `tetsuya-dev-jp`. All code in WatchDeck is written from scratch for movies and TV series; no code was copied.
 
 WatchDeck is an independent community plugin and is not affiliated with Obsidian, IMDb, Apple/iTunes, TVMaze, or TMDB. Movie and TV metadata and poster artwork belong to their respective rights holders.
+
+## Support
+
+If you find WatchDeck useful, you can support its development here:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/fjordor)
